@@ -14,21 +14,13 @@ Software Engineering student passionate about building things that solve real pr
 
 ## I code in
 
-![Java](https://skillicons.dev/icons?i=java)
-![C](https://skillicons.dev/icons?i=c)
-![Cpp](https://skillicons.dev/icons?i=cpp)
-![Python](https://skillicons.dev/icons?i=python)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![React](https://skillicons.dev/icons?i=react)
-![Vite](https://skillicons.dev/icons?i=vite)
-![Firebase](https://skillicons.dev/icons?i=firebase)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![Spring](https://skillicons.dev/icons?i=spring)
 ![HTML5](https://skillicons.dev/icons?i=html)
 ![CSS3](https://skillicons.dev/icons?i=css)
+![Java](https://skillicons.dev/icons?i=java)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Firebase](https://skillicons.dev/icons?i=firebase)
+![MySQL](https://skillicons.dev/icons?i=mysql)
 ![Git](https://skillicons.dev/icons?i=git)
-
 
 ## 🧩 LeetCode Stats
 
