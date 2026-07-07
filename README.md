@@ -29,16 +29,6 @@ Software Engineering student passionate about building things that solve real pr
 ![CSS3](https://skillicons.dev/icons?i=css)
 ![Git](https://skillicons.dev/icons?i=git)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yaseenaffana&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaseenaffana&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaseenaffana&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ## 🧩 LeetCode Stats
 
