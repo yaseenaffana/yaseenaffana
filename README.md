@@ -27,7 +27,6 @@ Software Engineering student passionate about building things that solve real pr
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/yaseenaffan?theme=dark&font=Noto%20Naskh%20Arabic" />
 </p>
-![LeetCode Stats](https://leetcard.jacoblin.cool/yaseenaffan?theme=dark&font=Noto%20Naskh%20Arabic)
 ## 📈 Contribution Graph
 
 <p align="center">
