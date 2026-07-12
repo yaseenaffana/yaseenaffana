@@ -2,7 +2,7 @@
 
 Software Engineering student passionate about building things that solve real problems.
 
-- 🎓 3rd-year CSE student at Anna University, Karaikudi (graduating 2027)
+- 🎓 Final-year CSE student at Anna University (graduating 2027)
 - 💼 Actively looking for **Software Engineering internships**
 - 🛠️ Worked as a Developer Intern @ Fnext (Java, MySQL, OOP, Git)
 - 🚀 Built **CampusWay Buzz** — a real-time campus bus tracking system (React, Firebase, Socket.IO)
