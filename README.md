@@ -1,4 +1,4 @@
-# Hi there 👋 It's me Yaseen
+# Hi there  It's me Yaseen
 
 Software Engineering student passionate about building things that solve real problems.
 
