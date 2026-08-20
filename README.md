@@ -22,11 +22,11 @@ Software Engineering student passionate about building things that solve real pr
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 ![Git](https://skillicons.dev/icons?i=git)
 
-## 🧩 LeetCode Stats
+<!--## 🧩 LeetCode Stats
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/yaseenaffan?theme=dark&font=Noto%20Naskh%20Arabic" />
-</p>
+</p>-->
 ## 📈 Contribution Graph
 
 <p align="center">
